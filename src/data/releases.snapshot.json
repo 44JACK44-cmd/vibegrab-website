@@ -1,7 +1,54 @@
 {
-  "fetchedAt": "2026-11-30T13:58:03.452Z",
+  "fetchedAt": "2026-12-01T21:31:08.397Z",
   "repo": "44JACK44-cmd/vibeGrab",
   "releases": [
+    {
+      "tag_name": "v1.1.52-64",
+      "name": "v1.1.52-64",
+      "body": "<!-- es -->\n## Correcciones\n- **Descargas de YouTube restauradas** - El vídeo y el audio se descargan directamente desde el enlace firmado del propio dispositivo, sin pasar por el servidor (que YouTube bloquea). Vuelven a funcionar los MP4 con audio, el audio y el MP3 real.\n\n<!-- en -->\n## Fixes\n- **YouTube downloads restored** - Video and audio are downloaded directly from the device's own signed link instead of the server (which YouTube blocks). MP4 with audio, audio-only and real MP3 work again.\n",
+      "draft": false,
+      "prerelease": false,
+      "published_at": "2026-11-30T22:33:52Z",
+      "created_at": "2026-11-30T22:23:57Z",
+      "html_url": "https://github.com/44JACK44-cmd/vibeGrab/releases/tag/v1.1.52-64",
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 345,
+          "digest": "sha256:79007c9ec650defc07dac403a14835a809100a49bc4e56feefb1ad9d5d617c02",
+          "browser_download_url": "https://github.com/44JACK44-cmd/vibeGrab/releases/download/v1.1.52-64/SHA256SUMS.txt",
+          "download_count": 1
+        },
+        {
+          "name": "VibeGrab-arm64-v8a.apk",
+          "size": 27220385,
+          "digest": "sha256:015e52d574ed109fdb29422e01121c2166705d495fdf10965bc68599efa76dae",
+          "browser_download_url": "https://github.com/44JACK44-cmd/vibeGrab/releases/download/v1.1.52-64/VibeGrab-arm64-v8a.apk",
+          "download_count": 2
+        },
+        {
+          "name": "VibeGrab-armeabi-v7a.apk",
+          "size": 25186169,
+          "digest": "sha256:6c9271a965f8f2ed57df4b0c090473d8769223bda352bcf0cf11b8946fe61a03",
+          "browser_download_url": "https://github.com/44JACK44-cmd/vibeGrab/releases/download/v1.1.52-64/VibeGrab-armeabi-v7a.apk",
+          "download_count": 1
+        },
+        {
+          "name": "VibeGrab-x86_64.apk",
+          "size": 28835242,
+          "digest": "sha256:8178a1b0bb74b1f4b97ed7ceeb2d13a257d27da88215ca3d7bd95ecbaaa8b128",
+          "browser_download_url": "https://github.com/44JACK44-cmd/vibeGrab/releases/download/v1.1.52-64/VibeGrab-x86_64.apk",
+          "download_count": 1
+        },
+        {
+          "name": "VibeGrab.apk",
+          "size": 71516870,
+          "digest": "sha256:090a84bfb178e2bda44a9bc4f9988a84f265814502cc90f227e84b0e263f6fc5",
+          "browser_download_url": "https://github.com/44JACK44-cmd/vibeGrab/releases/download/v1.1.52-64/VibeGrab.apk",
+          "download_count": 3
+        }
+      ]
+    },
     {
       "tag_name": "v1.1.51-63",
       "name": "v1.1.51-63",
@@ -17,35 +64,35 @@
           "size": 345,
           "digest": "sha256:253728d4c6fa3b80b0ba64eb3b3a19da86a3c018ed0c1bbd5c2828669f574e25",
           "browser_download_url": "https://github.com/44JACK44-cmd/vibeGrab/releases/download/v1.1.51-63/SHA256SUMS.txt",
-          "download_count": 0
+          "download_count": 1
         },
         {
           "name": "VibeGrab-arm64-v8a.apk",
           "size": 27154528,
           "digest": "sha256:77db0757467d45068edc8b9acafdf9a10c3235ef0215ce187ad4387d15fdfd2d",
           "browser_download_url": "https://github.com/44JACK44-cmd/vibeGrab/releases/download/v1.1.51-63/VibeGrab-arm64-v8a.apk",
-          "download_count": 2
+          "download_count": 3
         },
         {
           "name": "VibeGrab-armeabi-v7a.apk",
           "size": 25087540,
           "digest": "sha256:a25579dc234d23305f1278f202b9ae29c1243f983b691b604270a54c792df593",
           "browser_download_url": "https://github.com/44JACK44-cmd/vibeGrab/releases/download/v1.1.51-63/VibeGrab-armeabi-v7a.apk",
-          "download_count": 0
+          "download_count": 1
         },
         {
           "name": "VibeGrab-x86_64.apk",
           "size": 28769365,
           "digest": "sha256:3fd0b2c4c95a71080781bf34cc09851b6f85cea4b215f64125b45e7233862707",
           "browser_download_url": "https://github.com/44JACK44-cmd/vibeGrab/releases/download/v1.1.51-63/VibeGrab-x86_64.apk",
-          "download_count": 0
+          "download_count": 1
         },
         {
           "name": "VibeGrab.apk",
           "size": 71287172,
           "digest": "sha256:395adcb0ad72d6856263fb8266f75dbd07413b1bf3b572b08dd7efba71a27cf8",
           "browser_download_url": "https://github.com/44JACK44-cmd/vibeGrab/releases/download/v1.1.51-63/VibeGrab.apk",
-          "download_count": 2
+          "download_count": 3
         }
       ]
     },
